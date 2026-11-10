@@ -8,6 +8,10 @@ public class Ticket {
         }
     }
 
+    public int printUsedNumbers(){
+
+    }
+
     @Override
     public String toString() {
         String s = "";
