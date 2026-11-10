@@ -1,7 +1,15 @@
+import java.util.Arrays;
+
 public class Block {
     private int[] numbers;
 
     public Block(int numNumbers) {
+        if (numNumbers < 6){
+            numNumbers = 6;
+        }
+        if (numNumbers > 49){
+            numNumbers = 49;
+        }
         numbers = new int[numNumbers];
         int notRepeatedNumbers = 0;
         while (notRepeatedNumbers < numNumbers) {
@@ -18,12 +26,26 @@ public class Block {
                 notRepeatedNumbers++;
             }
         }
+        Arrays.sort(numbers);
+    }
+
+    public Block selected(){
 
     }
 
     @Override
     public String toString() {
-        return numbers;
+        String s = "";
+        boolean first = true;
+        for (int i = 0; i < numbers.length; i++){
+            if (first){
+                s += numbers[i];
+                first = false;
+            }else{
+                s += ", " + numbers[i];
+            }
+        }
+        return s;
     }
 }
 
