@@ -3,6 +3,10 @@ import java.util.Arrays;
 public class Block {
     private int[] numbers;
 
+    public Block(int[] numbers){
+        this.numbers = numbers;
+    }
+
     public Block(int numNumbers) {
         if (numNumbers < 6){
             numNumbers = 6;
@@ -29,10 +33,6 @@ public class Block {
         Arrays.sort(numbers);
     }
 
-    public Block selected(){
-
-    }
-
     @Override
     public String toString() {
         String s = "";
@@ -47,5 +47,10 @@ public class Block {
         }
         return s;
     }
+
+    public int[] getNumbers(){
+        return numbers;
+    }
+
 }
 
