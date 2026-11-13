@@ -4,5 +4,6 @@ public class Main {
         System.out.println(primitiva);
         Ticket t = new Ticket(8);
         System.out.println(t.toString());
+        t.printUsedNumbers();
     }
 }
